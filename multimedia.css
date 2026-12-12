@@ -1,0 +1,91 @@
+/* Makes padding stay inside each box's width */
+* {
+  box-sizing: border-box;
+}
+
+/* Page background, text colour and font */
+body {
+  margin: 0;
+  background: #f2f2f2;
+  color: #111;
+  font-family: "Trebuchet MS", sans-serif;
+  line-height: 1.5;
+}
+
+/* Centres the content */
+.page {
+  max-width: 960px;
+  margin: auto;
+  padding: 14px;
+}
+
+/* Black to grey header */
+header {
+  background: linear-gradient(160deg, green, yellow 50%, red 100%);
+  color: #fff;
+  padding: 48px 24px 22px;
+  border-radius: 12px;
+}
+
+/* Main title */
+header h1 {
+  margin: 0;
+  font: 48px Impact, "Arial Narrow", sans-serif;
+}
+
+/* Grey navigation bar */
+nav {
+  background: #e4e4e4;
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+
+/* Navigation link */
+nav a {
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Link colour when the mouse is over it */
+nav a:hover {
+  color: #666;
+}
+
+/* White box for the home section */
+section {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+/* Section heading */
+h2 {
+  margin-top: 0;
+}
+
+/* Footer text */
+footer {
+  text-align: center;
+  font-size: 14px;
+  padding: 10px;
+}
+/* Space above the media box */
+#media {
+  margin-top: 14px;
+}
+
+/* Audio player fills the width */
+audio {
+  width: 100%;
+}
+
+/* Video size and rounded corners */
+iframe {
+  width: 100%;
+  height: 315px;
+  border: 0;
+  border-radius: 8px;
+}

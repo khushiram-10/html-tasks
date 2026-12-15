@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== PAGE 1 ==================== -->
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">LEARN / <span>HUB</span></a>
+      <nav class="main-nav">
+        <a href="#" class="active">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Build your future</p>
+      <h1>Learn. Create. Grow.</h1>
+      <p class="lead">Explore web development one step at a time.</p>
+      <p class="note">Small lessons, big possibilities.</p>
+      <a href="#courses" class="btn">Explore courses</a>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses" id="courses">
+    <div class="container">
+      <h2>Featured courses</h2>
+      <p class="section-sub">Choose a topic and start learning.</p>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card-number">01</span>
+          <h3>CSS Selectors</h3>
+          <p>Target the right elements.</p>
+          <ul>
+            <li>Classes and IDs</li>
+            <li>Combinators</li>
+          </ul>
+          <a href="#" class="card-link">View course</a>
+        </article>
+
+        <article class="card">
+          <span class="card-number">02</span>
+          <h3>Text &amp; Fonts</h3>
+          <p>Make content readable.</p>
+          <ul>
+            <li>Web fonts</li>
+            <li>Text styling</li>
+          </ul>
+          <a href="#" class="card-link">View course</a>
+        </article>
+
+        <article class="card recommended">
+          <span class="badge">Recommended</span>
+          <span class="card-number">03</span>
+          <h3>Box Model</h3>
+          <p>Build beautiful cards.</p>
+          <ul>
+            <li>Spacing and borders</li>
+            <li>Visual effects</li>
+          </ul>
+          <a href="#" class="card-link">View course</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section class="tips">
+    <div class="container">
+      <div class="tips-text">
+        <h2>Learning tips</h2>
+        <p>Practice daily and keep your code organized.</p>
+        <ol>
+          <li>Write clean HTML.</li>
+          <li>Test your styles in the browser.</li>
+        </ol>
+      </div>
+
+      <aside class="notice">
+        <h4>Notice</h4>
+        <p>Keep learning, even when it gets tricky.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <a href="#" class="logo">LEARN / <span>HUB</span></a>
+      <p>Learn something new every day.</p>
+      <p class="footer-links"><a href="#">About</a> / <a href="#">Help</a> / <a href="#">Contact: 9785382321</a></p>
+    </div>
+  </footer>
+
+
+  <!-- ==================== PAGE 2 ==================== -->
+
+  <section class="container details" id="style-details">
+
+    <p class="eyebrow">Design reference / Interaction &amp; details</p>
+    <h1>Style details</h1>
+    <p class="section-sub">Visual states and small components used in the same webpage.</p>
+
+    <!-- 01 COLOR PALETTE -->
+    <div class="panel">
+      <h2><span class="num">01</span> Color palette</h2>
+      <div class="swatches">
+        <div class="swatch">
+          <span class="chip chip-navy"></span>
+          <strong>Navy</strong>
+          <code>#183153</code>
+        </div>
+        <div class="swatch">
+          <span class="chip chip-teal"></span>
+          <strong>Teal</strong>
+          <code>#087F8C</code>
+        </div>
+        <div class="swatch">
+          <span class="chip chip-canvas"></span>
+          <strong>Canvas</strong>
+          <code>#F0F4F8</code>
+        </div>
+        <div class="swatch">
+          <span class="chip chip-hero"></span>
+          <strong>Hero</strong>
+          <code>#E4F2F2</code>
+        </div>
+        <div class="swatch">
+          <span class="chip chip-body"></span>
+          <strong>Body text</strong>
+          <code>#526477</code>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 TYPOGRAPHY -->
+    <div class="panel">
+      <h2><span class="num">02</span> Typography</h2>
+      <p class="eyebrow">Learn something new</p>
+      <h3 class="type-heading">Learn. Create. Grow.</h3>
+      <p>Readable body text with comfortable line spacing.</p>
+      <p class="note-italic">A short italic note for extra emphasis.</p>
+      <p class="font-credit">Google Font: Poppins (suggested)</p>
+    </div>
+
+    <!-- 03 LINK AND BUTTON STATES -->
+    <div class="panel">
+      <h2><span class="num">03</span> Link and button states</h2>
+
+      <div class="state-row">
+        <span class="state-label">Default</span>
+        <a href="#" class="btn">Explore courses</a>
+        <a href="#" class="card-link">View course</a>
+      </div>
+
+      <div class="state-row">
+        <span class="state-label">Hover</span>
+        <a href="#" class="btn demo-hover">Explore courses</a>
+        <a href="#" class="card-link demo-hover-link">View course</a>
+      </div>
+
+      <div class="state-row">
+        <span class="state-label">Focus</span>
+        <a href="#" class="btn demo-focus">Explore courses</a>
+        <a href="#" class="card-link demo-focus-link">View course</a>
+      </div>
+    </div>
+
+    <!-- 04 BOX MODEL AND OVERFLOW -->
+    <div class="panel">
+      <h2><span class="num">04</span> Box model and overflow reference</h2>
+
+      <div class="box-demo">
+        <div class="margin-box">
+          <span class="box-label">Margin</span>
+          <div class="border-box">
+            <span class="box-label">Border + padding</span>
+            <div class="content-box">
+              <span class="box-label">Content</span>
+              <p>Card text</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-demo">
+        <h4>Scrollable notice</h4>
+        <p>Welcome to Learn Hub.</p>
+        <p>Explore the featured lessons.</p>
+        <p>Practice and review each topic.</p>
+        <p>More learning resources below.</p>
+        <p>Continue reading to discover more.</p>
+        <p>Fixed-height panel with vertical overflow.</p>
+      </div>
+    </div>
+
+    <p class="scope-note">
+      Implementation scope: selectors (including relationships and attributes), cascade, specificity,
+      text and font properties, links, lists, hover, box model, outline, overflow and box-sizing.
+      Use normal document flow or inline-block cards; Flexbox and Grid are not required.
+    </p>
+
+  </section>
+
+</body>
+</html>
